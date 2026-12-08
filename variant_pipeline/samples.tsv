@@ -1,0 +1,33 @@
+# species	sample	lib_id	role
+# lib_id  = prefix of raw FASTQ names in RAW_DIR (taken from the ##commandline of your existing VCFs)
+# role    = parent (reads for de novo reference; ALSO aligned + called as baseline control) | colony
+S_m	Sm12_parent	L149358	parent
+S_m	Sm12_17-11P_R2_04_D08	L149351	colony
+S_m	Sm12_23-12P_R10_04_B08	L149349	colony
+S_m	Sm12_23-12P_R8_04_E08	L149352	colony
+S_m	Sm12_23-12P_R9_04_F08	L149353	colony
+S_m	Sm12_AMK_P_R1_04_E09	L149360	colony
+S_m	Sm12_AMK_P_R2_04_F09	L149361	colony
+S_m	Sm12_AMK_P_R3_04_G09	L149362	colony
+S_m	Sm12_AMK_P_R4_04_D09	L149359	colony
+S_m	Sm12_CL_P_R1_04_D10	L149366	colony
+S_m	Sm12_CL_P_R2_04_E10	L149367	colony
+S_m	Sm12_CL_P_R3_04_F10	L149368	colony
+S_m	Sm12_CL_P_R5_04_G10	L149369	colony
+S_m	Sm12_TGC_P_R1_04_H09	L149363	colony
+S_m	Sm12_TGC_P_R2_04_A10	L149364	colony
+S_m	Sm12_TGC_P_R3_04_H07	L149347	colony
+S_m	Sm12_TGC_P_R4_04_G07	L149346	colony
+S_m	Sm12_TGC_P_R5_04_A08	L149348	colony
+S_m	Sm12_TGC_P_R6_04_C10	L149365	colony
+K_p	Kp12_8-12P_R1_04_B09	L149357	colony
+K_p	Kp12_8-12P_R2_04_C08	L149350	colony
+K_p	Kp12_8-12P_R4_04_A09	L149356	colony
+K_p	Kp12_8-12P_R5_04_H08	L149355	colony
+K_p	Kp12_9-12P_R2_04_G08	L149354	colony
+P_a	s50071_12-11P_R1_04_E07	L149344	colony
+P_a	s50071_12-11P_R5_04_F07	L149345	colony
+P_a	s50071_15-11P_R2_04_A07	L149340	colony
+P_a	s50071_17-11P_R2_04_B07	L149341	colony
+P_a	s50071_17-11P_R3_04_C07	L149342	colony
+P_a	s50071_17-11P_R4_04_D07	L149343	colony
